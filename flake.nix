@@ -55,6 +55,7 @@
 
           frontend-labs_simple-site = inputs'.frontend-labs.packages.simple-site;
           frontend-labs_dashboard-site = inputs'.frontend-labs.packages.dashboard-site;
+          frontend-labs_store-site = inputs'.frontend-labs.packages.store-site;
         };
       };
     };
